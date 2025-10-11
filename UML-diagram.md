@@ -1,3 +1,5 @@
+``` mermaid
+
 graph TD
     subgraph Frontend (React/Vue.js)
         UI[User Interface]
