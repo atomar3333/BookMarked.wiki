@@ -1,7 +1,7 @@
 ``` mermaid
 
 graph TD
-    subgraph Frontend (React/Vue.js)
+    subgraph Frontend 
         UI[User Interface]
     end
 
