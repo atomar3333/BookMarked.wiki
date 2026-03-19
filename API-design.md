@@ -8,6 +8,6 @@
 4 | PUT | /users/{userId} | Update user profile | UserId  |  | pending
 5 | DELETE | /users/{userId} | Delete user account |UserId  | 204 | done
 6 | GET | /users/search | Search users by username |UserName  | List matching userName | Done
-7 | GET | /auth/health | Health check |UserInfo  |  | pending
+7 | GET | /auth/health | Health check | -  | returns status | done
 
  
