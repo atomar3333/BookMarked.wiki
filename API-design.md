@@ -11,3 +11,14 @@
 7 | GET | /auth/health | Health check | -  | returns status | done
 
  
+#Books
+
+| Method | Endpoint | Description | Status 
+|--------|----------|-------------|--------|
+| POST | /api/books | Create a new book | Pending |
+| GET | /api/books/{bookId} | Get book by ID | Pending 
+| GET | /api/books/all | Get all books (paginated) | Pending 
+| GET | /api/books/search/title | Search by title (case-insensitive) | Pending 
+| GET | /api/books/search/author | Search by author (case-insensitive) | Pending 
+| PUT | /api/books/{bookId} | Update book details | Pending 
+| DELETE | /api/books/{bookId} | Delete book | Pending 
