@@ -26,13 +26,13 @@
 
 # Reviews 
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| POST | /api/reviews | Create a review |
-| GET | /api/reviews/{reviewId} | Get review by ID |
-| PUT | /api/reviews/{reviewId} | Update review |
-| DELETE | /api/reviews/{reviewId} | Delete review |
-| GET | /api/reviews/all | Get all reviews (paginated) |
-| GET | /api/reviews/books/{bookId} | Get reviews by book (paginated) |
-| GET | /api/reviews/users/{userId} | Get reviews by user (paginated) |
-| GET | /api/reviews/books/{bookId}/average-rating | Get average rating for a book |
+| Method | Endpoint | Description | Status |
+|--------|----------|-------------| --------|
+| POST | /api/reviews | Create a review | Pending |
+| GET | /api/reviews/{reviewId} | Get review by ID | Pending |
+| PUT | /api/reviews/{reviewId} | Update review | Pending |
+| DELETE | /api/reviews/{reviewId} | Delete review | Pending |
+| GET | /api/reviews/all | Get all reviews (paginated) | Pending |
+| GET | /api/reviews/books/{bookId} | Get reviews by book (paginated) | Pending |
+| GET | /api/reviews/users/{userId} | Get reviews by user (paginated) | Pending |
+| GET | /api/reviews/books/{bookId}/average-rating | Get average rating for a book | Pending |
