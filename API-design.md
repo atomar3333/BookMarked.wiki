@@ -44,7 +44,7 @@
 |--------|----------|-------------|-------|
 | POST | /api/reading-status | Create reading status | Done |
 | GET | /api/reading-status/{statusId} | Get reading status by ID | Dpne
-| PUT | /api/reading-status/{statusId} | Update reading status |
+| PUT | /api/reading-status/{statusId} | Update reading status | DONE(fix bugs)
 | DELETE | /api/reading-status/{statusId} | Delete reading status | Done
 | GET | /api/reading-status/all | Get all reading statuses (paginated) | Done
 | GET | /api/reading-status/users/{userId} | Get statuses by user (paginated) | Done
