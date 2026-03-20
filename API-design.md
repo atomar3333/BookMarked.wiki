@@ -11,7 +11,7 @@
 7 | GET | /auth/health | Health check | -  | returns status | done
 
  
-#Books
+# Books
 
 | Method | Endpoint | Description | Status 
 |--------|----------|-------------|--------|
@@ -22,3 +22,17 @@
 | GET | /api/books/search/author | Search by author (case-insensitive) | Done
 | PUT | /api/books/{bookId} | Update book details | Done
 | DELETE | /api/books/{bookId} | Delete book | Done 
+
+
+# Reviews 
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | /api/reviews | Create a review |
+| GET | /api/reviews/{reviewId} | Get review by ID |
+| PUT | /api/reviews/{reviewId} | Update review |
+| DELETE | /api/reviews/{reviewId} | Delete review |
+| GET | /api/reviews/all | Get all reviews (paginated) |
+| GET | /api/reviews/books/{bookId} | Get reviews by book (paginated) |
+| GET | /api/reviews/users/{userId} | Get reviews by user (paginated) |
+| GET | /api/reviews/books/{bookId}/average-rating | Get average rating for a book |
