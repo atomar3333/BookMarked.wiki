@@ -65,3 +65,14 @@
 | DELETE | /api/lists/{listId}/books/{bookId} | Remove book from list | Done
 | GET | /api/lists/{listId}/books | Get books in a list (paginated) | Done
 | GET | /api/lists/{listId}/books/count | Get book count in a list | Done
+
+# Follower
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | /api/followers/{followerId}/follow/{followingId} | Follow a user |
+| DELETE | /api/followers/{followerId}/unfollow/{followingId} | Unfollow a user |
+| GET | /api/followers/{userId}/followers | Get all followers of a user |
+| GET | /api/followers/{userId}/following | Get all users a user is following |
+| GET | /api/followers/{userId}/followers/count | Get follower count |
+| GET | /api/followers/{userId}/following/count | Get following count |
