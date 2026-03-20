@@ -5,7 +5,7 @@
 -- | -- | -- | -- | -- | -- | --
 2 | GET | /users/{userId} | Get user profile |UserId  | UserProfile  | done
 3 | GET | /users/all | Get all users  |UserInfo  |  | done
-4 | PUT | /users/{userId} | Update user profile | UserId  |  | pending
+4 | PUT | /users/{userId} | Update user profile | UserId  |  | done
 5 | DELETE | /users/{userId} | Delete user account |UserId  | 204 | done
 6 | GET | /users/search | Search users by username |UserName  | List matching userName | Done
 7 | GET | /auth/health | Health check | -  | returns status | done
