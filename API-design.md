@@ -15,7 +15,7 @@
 
 | Method | Endpoint | Description | Status 
 |--------|----------|-------------|--------|
-| POST | /api/books | Create a new book | Pending |
+| POST | /api/books/add-book | Create a new book | Pending |
 | GET | /api/books/{bookId} | Get book by ID | Pending 
 | GET | /api/books/all | Get all books (paginated) | Pending 
 | GET | /api/books/search/title | Search by title (case-insensitive) | Pending 
