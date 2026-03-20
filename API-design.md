@@ -50,3 +50,18 @@
 | GET | /api/reading-status/users/{userId} | Get statuses by user (paginated) | Done
 | GET | /api/reading-status/books/{bookId} | Get statuses by book (paginated) | Done
 | GET | /api/reading-status/users/{userId}/books/{bookId} | Get status for a user-book pair | Done
+
+# Lists
+
+| Method | Endpoint | Description | Status
+|--------|----------|-------------| ------
+| POST | /api/lists | Create a new list | Pending
+| GET | /api/lists/{listId} | Get list by ID |
+| PUT | /api/lists/{listId} | Update list title and description |
+| DELETE | /api/lists/{listId} | Delete a list |
+| GET | /api/lists/all | Get all lists (paginated) |
+| GET | /api/lists/users/{userId} | Get lists by user (paginated) |
+| POST | /api/lists/{listId}/books/{bookId} | Add book to list |
+| DELETE | /api/lists/{listId}/books/{bookId} | Remove book from list |
+| GET | /api/lists/{listId}/books | Get books in a list (paginated) |
+| GET | /api/lists/{listId}/books/count | Get book count in a list |
