@@ -61,7 +61,7 @@
 | DELETE | /api/lists/{listId} | Delete a list | Done
 | GET | /api/lists/all | Get all lists (paginated) | Done
 | GET | /api/lists/users/{userId} | Get lists by user (paginated) | Done
-| POST | /api/lists/{listId}/books/{bookId} | Add book to list |
-| DELETE | /api/lists/{listId}/books/{bookId} | Remove book from list |
-| GET | /api/lists/{listId}/books | Get books in a list (paginated) |
-| GET | /api/lists/{listId}/books/count | Get book count in a list |
+| POST | /api/lists/{listId}/books/{bookId} | Add book to list | Done
+| DELETE | /api/lists/{listId}/books/{bookId} | Remove book from list | Done
+| GET | /api/lists/{listId}/books | Get books in a list (paginated) | Done
+| GET | /api/lists/{listId}/books/count | Get book count in a list | Done
