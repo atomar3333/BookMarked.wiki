@@ -42,11 +42,11 @@
 
 | Method | Endpoint | Description |Status
 |--------|----------|-------------|-------|
-| POST | /api/reading-status | Create reading status | Pending |
-| GET | /api/reading-status/{statusId} | Get reading status by ID |
+| POST | /api/reading-status | Create reading status | Done |
+| GET | /api/reading-status/{statusId} | Get reading status by ID | Dpne
 | PUT | /api/reading-status/{statusId} | Update reading status |
-| DELETE | /api/reading-status/{statusId} | Delete reading status |
-| GET | /api/reading-status/all | Get all reading statuses (paginated) |
-| GET | /api/reading-status/users/{userId} | Get statuses by user (paginated) |
-| GET | /api/reading-status/books/{bookId} | Get statuses by book (paginated) |
-| GET | /api/reading-status/users/{userId}/books/{bookId} | Get status for a user-book pair |
+| DELETE | /api/reading-status/{statusId} | Delete reading status | Done
+| GET | /api/reading-status/all | Get all reading statuses (paginated) | Done
+| GET | /api/reading-status/users/{userId} | Get statuses by user (paginated) | Done
+| GET | /api/reading-status/books/{bookId} | Get statuses by book (paginated) | Done
+| GET | /api/reading-status/users/{userId}/books/{bookId} | Get status for a user-book pair | Done
