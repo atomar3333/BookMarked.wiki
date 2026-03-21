@@ -1,14 +1,16 @@
 # Auth
 
+S.no | Method | Endpoint | Description | Input | code | Status 
+-- | -- | -- | -- | -- | -- | --
 1 | POST | /api/auth/login | Register new user |UserInfo  | 204 | done
 2 | POST | api/auth/login  | Login |UserInfo  | 204 | done
 
 
 # Users
 
- 
-1 | POST | /auth/register | Register new user |UserInfo  | 204 | done
+S.no | Method | Endpoint | Description | Input | code | Status 
 -- | -- | -- | -- | -- | -- | --
+1 | POST | /auth/register | Register new user |UserInfo  | 204 | done
 2 | GET | /users/{userId} | Get user profile |UserId  | UserProfile  | done
 3 | GET | /users/all | Get all users  |UserInfo  |  | done
 4 | PUT | /users/{userId} | Update user profile | UserId  |  | done
