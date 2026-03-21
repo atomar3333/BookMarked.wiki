@@ -1,3 +1,9 @@
+# Auth
+
+1 | POST | /api/auth/login | Register new user |UserInfo  | 204 | done
+2 | POST | api/auth/login  | Login |UserInfo  | 204 | done
+
+
 # Users
 
  
